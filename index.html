@@ -6,23 +6,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SBA-316</title>
     <link rel="stylesheet" href="./styles/styles.css" />
-    <script src="./scripts/script.js"></script>
+    <script defer src="./scripts/script.js"></script>
 </head>
 
 <body>
-    <form action="javascript: alert('Success!');" name="myForm" method="POST" id="form">
-        <input type="text" name="name" placeholder="Name" />
-        <input type="text" name="email" placeholder="Email" />
-        <input type="text" name="zip" placeholder="Zip Code" />
-        <select name="country">
-            <option value="">Select Country</option>
-            <option value="USA">USA</option>
-            <option value="UK">UK</option>
-            <option value="UAE">UAE</option>
-        </select>
-        <input type="password" name="password" placeholder="Password" />
-        <input type="submit" value="Submit" />
-    </form>
+  <h2>Rainbow Color Guessing Game</h2>
+
+  <!-- Nickname Form -->
+  <form id="nicknameForm">
+    <input
+      type="text"
+      id="nicknameInput"
+      placeholder="Enter Nickname"
+      pattern="^[a-zA-Z]+$"
+      title="Letters only"
+      required
+    />
+    <input type="submit" value="Start Game" />
+  </form>
+
+  <!-- Greeting -->
+  <h2 id="greeting"></h2>
+
+  <!-- Rainbow Guess Form -->
+  <form id="colorForm" style="display:none;">
+    <input
+      type="text"
+      id="colorInput"
+      placeholder="Type a color name"
+      required
+    />
+    <input type="submit" value="Add Color" />
+    <p id="colorError" style="color:red;"></p>
+  </form>
+
+  <!-- List of guessed colors -->
+  <ul id="colorList"></ul>
 </body>
 
 </html>

@@ -20,8 +20,8 @@ Since topic and content are secondary to functionality for this assessment, we h
 
 | Requirement | Weight |
 | --- | --- |
-| Cache at least one element using selectElementById. | 5% |
-| Cache at least one element using querySelector or querySelectorAll. | 5% |
+| ✅ Cache at least one element using selectElementById. | 5% |
+| ✅ Cache at least one element using querySelector or querySelectorAll. | 5% |
 | Use the parent-child-sibling relationship to navigate between elements at least once (firstChild, lastChild, parentNode, nextElementSibling, etc.). | 5% |
 | Iterate over a collection of elements to accomplish some task. | 10% |
 | Create at least one element using createElement. | 5% |
