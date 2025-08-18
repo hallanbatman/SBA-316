@@ -21,13 +21,12 @@ let guessedColors = [];
 nicknameForm.addEventListener("submit", function (e) {
     e.preventDefault();
 
-    greeting.textContent = `Hello, ${nicknameInput.value}! Start guessing the rainbow colors below.`;
+    // textContent 'nickname' + display colorForm onto 'block'
+    greeting.textContent = `Hello, ${nicknameInput.value}! 🌈 Start guessing the rainbow colors below.`;
     colorForm.style.display = "block";
 
-    // BOM: alert + innerWidth
-    alert("Welcome to the Rainbow Game!");
-    console.log(`Nickname: ${nicknameInput.value}`);
-    nicknameInput.value = "";
+    console.log(`${nicknameInput.value} started a new game.`);
+    //nicknameInput.value = "";
 });
 
 // Color submission 
@@ -43,11 +42,11 @@ colorForm.addEventListener("submit", function (e) {
     colorError.textContent = "";
 
     // Log every attempt (correct or incorrect)
-    console.log(`User guessed: ${guessedColor}`);
+    console.log(`${nicknameInput.value} guessed: ${guessedColor}`);
 
     // Validate against rainbow
     if (!rainbowColors.includes(guessedColor)) {
-        colorError.textContent = `Invalid input: "${guessedColor}" is not in the rainbow!`;
+        colorError.textContent = `Invalid input: "${guessedColor}" is not in the rainbow! 🌈`;
 
         // Clear error after 3 seconds
         setTimeout(() => { colorError.textContent = ""; }, 3000);
@@ -122,8 +121,8 @@ colorForm.addEventListener("submit", function (e) {
     if (guessedColors.length === rainbowColors.length && guessedColors.every((val, idx) => val === rainbowColors[idx])) {
 
         // BOM: alert
-        alert("Congratulations! You guessed all the colors and sequence correctly!");
-        console.log(`Won the game`);
+        alert(`Congratulations ${nicknameInput.value}! 🌈 You guessed all the colors and sequence correctly!`);
+        console.log(`${nicknameInput.value} won the game`);
 
         // Reset game
         guessedColors = [];//stored guesses

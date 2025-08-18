@@ -1,5 +1,32 @@
 # SBA-316 | The Document Object Model
 
+## Project Description
+
+- I used DOM properties, methods and techniques to create a dynamic web application in a guessing game format.
+- To start the game, the user inputs a nickname, there's a HTML validation to accept only letters using regex patterns.
+- Then, the game `getElementById` to return the user's nickanme and display a greetings message to stat the game.
+- The game consist of the user trying to guess the rainbow's color names and order of an array `rainbowColors` correctly.
+- The user inputs a color into a text field, and the game validates the input:
+    - Only the seven rainbow colors are accepted (Red, Orange, Yellow, Green, Blue, Indigo, Violet).
+    - Inputs are case-insensitive (uppercase, lowercase, or mixed).
+    - Duplicate guesses are prevented, with feedback shown to the user.
+- If the user guesses a valid color, it is appended to a list `(<ul><li>)`, along with:
+    - A square color box showing the actual background color.
+    - An “X” button to remove the color from the list if desired.
+- Colors guessed in the correct order are highlighted in green;
+- Incorrectly ordered colors are highlighted in light red.
+- Feedback messages (errors, hints, and success messages) are shown dynamically using `innerHTML` and styled in green/red for clarity.
+- Messages are automatically cleared after a few seconds using `setTimeout()` to keep the interface clean.
+- When the player successfully completes the rainbow sequence, a BOM `alert` congratulates them, and the game resets.
+- DOM techniques:
+    - For element selection `getElementById` and `querySelector`.
+    - Creating and appending elements with `createElement`, `appendChild`, and `DocumentFragment`.
+    - Navigating parent-child relationships when removing items.
+    - Dynamically modifying styles using `classList`.
+    - Updating attributes with `.setAttribute()`.
+- BOM technique:
+    - `alert()` for user interaction.
+
 ## Objectives
 - Use DOM properties, methods, and techniques to create a web application that provides a dynamic user experience.
 - Use BOM properties, methods, and techniques to facilitate creation of a dynamic web application.
@@ -20,8 +47,8 @@ Since topic and content are secondary to functionality for this assessment, we h
 
 | Requirement | Weight |
 | --- | --- |
-| ✅ Cache at least one element using selectElementById. | 5% |
-| ✅ Cache at least one element using querySelector or querySelectorAll. | 5% |
+| Cache at least one element using selectElementById. | 5% |
+| Cache at least one element using querySelector or querySelectorAll. | 5% |
 | Use the parent-child-sibling relationship to navigate between elements at least once (firstChild, lastChild, parentNode, nextElementSibling, etc.). | 5% |
 | Iterate over a collection of elements to accomplish some task. | 10% |
 | Create at least one element using createElement. | 5% |
