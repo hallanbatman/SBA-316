@@ -26,7 +26,7 @@ nicknameForm.addEventListener("submit", function (e) {
     colorForm.style.display = "block";
 
     console.log(`${nicknameInput.value} started a new game.`);
-    //nicknameInput.value = "";
+    
 });
 
 // Color submission 
@@ -130,6 +130,7 @@ colorForm.addEventListener("submit", function (e) {
         colorForm.reset();//input field
         greeting.textContent = "";//greetings
         colorForm.style.display = "none";//form
+        nicknameInput.value = "";//nickname
     }
 
     colorInput.value = "";
